@@ -1,1 +1,6 @@
-Welcome to the proxmox_setup wiki!
+Welcome to my personal Proxmox Setup Guide!
+
+Section:
+- [Installation](https://github.com/s7117/proxmox_setup/wiki/Installation)
+- [VM Setup](https://github.com/s7117/proxmox_setup/wiki/VM-Setup)
+- [Container Setup](https://github.com/s7117/proxmox_setup/wiki/Container-Setup)
